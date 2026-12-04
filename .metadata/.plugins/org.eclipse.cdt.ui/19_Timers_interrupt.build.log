@@ -1,0 +1,10 @@
+02:43:45 **** Incremental Build of configuration Debug for project 19_Timers_interrupt ****
+make -j12 all 
+arm-none-eabi-size  19_Timers_interrupt.elf 
+   text	   data	    bss	    dec	    hex	filename
+   3868	     92	   1900	   5860	   16e4	19_Timers_interrupt.elf
+Finished building: default.size.stdout
+ 
+
+02:43:45 Build Finished. 0 errors, 0 warnings. (took 282ms)
+

@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Rename resource &apos;14_input_compare&apos; to &apos;14_input_capture&apos;" description="Rename resource &apos;14_input_compare&apos;" flags="7" id="org.eclipse.ltk.core.refactoring.rename.resource" input="/14_input_compare" name="14_input_capture" stamp="1781428096453" updateReferences="true"/>
+</session>

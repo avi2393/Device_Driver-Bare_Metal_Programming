@@ -1,0 +1,10 @@
+02:02:30 **** Incremental Build of configuration Debug for project 10_adc_continuoues_conversion ****
+make -j12 all 
+arm-none-eabi-size  10_adc_continuoues_conversion.elf 
+   text	   data	    bss	    dec	    hex	filename
+   5340	     92	   1908	   7340	   1cac	10_adc_continuoues_conversion.elf
+Finished building: default.size.stdout
+ 
+
+02:02:30 Build Finished. 0 errors, 0 warnings. (took 264ms)
+

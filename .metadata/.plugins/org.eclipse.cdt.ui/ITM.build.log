@@ -1,0 +1,10 @@
+16:47:12 **** Incremental Build of configuration Debug for project ITM ****
+make -j12 all 
+arm-none-eabi-size  ITM.elf 
+   text	   data	    bss	    dec	    hex	filename
+  15156	    456	   1904	  17516	   446c	ITM.elf
+Finished building: default.size.stdout
+ 
+
+16:47:12 Build Finished. 0 errors, 0 warnings. (took 304ms)
+

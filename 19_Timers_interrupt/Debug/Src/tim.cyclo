@@ -1,0 +1,4 @@
+D:/Bare_metal_programming/chip_headers/CMSIS/Include/core_cm4.h:1684:22:__NVIC_EnableIRQ	2
+../Src/tim.c:18:6:tim2_1hz_interrupt_init	1
+../Src/tim.c:43:6:tim2_1hz_init	1
+../Src/tim.c:62:6:tim2_sec	2

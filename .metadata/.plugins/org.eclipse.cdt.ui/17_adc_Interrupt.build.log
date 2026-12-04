@@ -1,0 +1,10 @@
+19:18:44 **** Incremental Build of configuration Debug for project 17_adc_Interrupt ****
+make -j12 all 
+arm-none-eabi-size  17_adc_Interrupt.elf 
+   text	   data	    bss	    dec	    hex	filename
+   5440	     92	   1908	   7440	   1d10	17_adc_Interrupt.elf
+Finished building: default.size.stdout
+ 
+
+19:18:44 Build Finished. 0 errors, 0 warnings. (took 150ms)
+

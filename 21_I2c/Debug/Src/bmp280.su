@@ -1,0 +1,11 @@
+../Src/bmp280.c:21:9:bmp280_read_reg	24	static
+../Src/bmp280.c:28:6:bmp280_write_reg	24	static
+../Src/bmp280.c:35:13:bmp280_read_burst	24	static
+../Src/bmp280.c:42:13:bmp280_delay	16	static,ignoring_inline_asm
+../Src/bmp280.c:49:13:bmp280_read_calibration	32	static
+../Src/bmp280.c:74:16:bmp280_compensate_T	24	static
+../Src/bmp280.c:88:17:bmp280_compensate_P	328	static
+../Src/bmp280.c:115:8:bmp280_init	8	static
+../Src/bmp280.c:141:6:bmp280_read_raw	24	static
+../Src/bmp280.c:153:6:bmp280_read_q24_8	24	static
+../Src/bmp280.c:163:6:bmp280_read	24	static

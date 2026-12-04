@@ -1,0 +1,8 @@
+2026-11-22 00:22:46,377 [INFO] WebApp:403 - JxBrowser engine has been closed 
+2026-11-22 00:22:46,396 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-11-22 00:22:46,396 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-11-22 00:22:47,393 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-11-22 00:22:47,393 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-11-22 00:22:48,392 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-11-22 00:22:48,392 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-11-22 00:22:49,083 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 

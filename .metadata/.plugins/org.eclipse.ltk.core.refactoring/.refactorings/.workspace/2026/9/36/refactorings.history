@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Delete resource &apos;22_spi/16_uart_rx_interrupt Debug.launch&apos;" deleteContents="false" description="Delete resource &apos;22_spi/16_uart_rx_interrupt Debug.launch&apos;" element1="/22_spi/16_uart_rx_interrupt Debug.launch" flags="7" id="org.eclipse.ltk.core.refactoring.delete.resources" resources="1" stamp="1788355302425"/>
+</session>

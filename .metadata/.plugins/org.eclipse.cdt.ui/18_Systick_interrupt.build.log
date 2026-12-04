@@ -1,0 +1,10 @@
+02:02:10 **** Incremental Build of configuration Debug for project 18_Systick_interrupt ****
+make -j12 all 
+arm-none-eabi-size  18_Systick_interrupt.elf 
+   text	   data	    bss	    dec	    hex	filename
+   3764	     92	   1900	   5756	   167c	18_Systick_interrupt.elf
+Finished building: default.size.stdout
+ 
+
+02:02:10 Build Finished. 0 errors, 0 warnings. (took 278ms)
+

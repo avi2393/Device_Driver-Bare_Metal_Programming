@@ -1,0 +1,10 @@
+17:09:18 **** Incremental Build of configuration Debug for project 1led_blink_addr_struct ****
+make -j12 all 
+arm-none-eabi-size  1led_blink_addr_struct.elf 
+   text	   data	    bss	    dec	    hex	filename
+    732	      0	   1568	   2300	    8fc	1led_blink_addr_struct.elf
+Finished building: default.size.stdout
+ 
+
+17:09:19 Build Finished. 0 errors, 0 warnings. (took 231ms)
+

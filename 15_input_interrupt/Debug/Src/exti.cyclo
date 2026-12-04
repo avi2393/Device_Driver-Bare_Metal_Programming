@@ -1,0 +1,2 @@
+D:/Bare_metal_programming/chip_headers/CMSIS/Include/core_cm4.h:1684:22:__NVIC_EnableIRQ	2
+../Src/exti.c:14:6:PA0_exti_init	1

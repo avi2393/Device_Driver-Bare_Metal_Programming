@@ -1,0 +1,10 @@
+02:52:11 **** Incremental Build of configuration Debug for project 14_input_capture ****
+make -j12 all 
+arm-none-eabi-size  14_input_capture.elf 
+   text	   data	    bss	    dec	    hex	filename
+    936	      0	   1568	   2504	    9c8	14_input_capture.elf
+Finished building: default.size.stdout
+ 
+
+02:52:11 Build Finished. 0 errors, 0 warnings. (took 140ms)
+

@@ -1,0 +1,4 @@
+../Src/adxl345.c:7:6:adxl_read_address	1
+../Src/adxl345.c:13:6:adxl_write	1
+../Src/adxl345.c:22:6:adxl_read_values	1
+../Src/adxl345.c:28:6:adxl_init	1
